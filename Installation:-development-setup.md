@@ -8,10 +8,10 @@ What you'll need:
 
 * The [Android SDK](http://developer.android.com/sdk/). To build the code, you’ll need the Android SDK. When installing the Android SDK, use the point-and-click installer, as otherwise it will download 3GB of stuff containing every possible component package, which is not necessary (see next bullet-point below).
 
-* Android SDK packages: Once you have the base SDK, you then need to add various components.  Make sure you have these:
-  * API level 8 (i.e. Android version 2.2)
+* Android SDK (Software Development Kit) packages: Once you have the base SDK, you then need to add various components.  You only need these:
+  * API level 8 (i.e. Android version 2.2) - you don't need the default (v15)
   * SDK Tools
-  * SDK Platform Tools
+  * SDK Platform-tools
 
 * The [Android Development Tools (ADT) Plugin for Eclipse](http://developer.android.com/sdk/eclipse-adt.html#installing)
 
