@@ -11,6 +11,6 @@ What you'll need:
   * SDK Tools
   * SDK Platform Tools
 
-* Eclipse IDE. Strictly speaking, the SDK and a text editor are more or less all you need, but you will probably find this a little easier using it with the Eclipse IDE. The integration with Eclipse is very good, the code completion support will help you work your way through an unfamiliar API, and the debugging support is excellent.  [Installing the Android Tools for Eclipse]
+* Eclipse IDE. Strictly speaking, the SDK and a text editor are more or less all you need, but you will probably find this a little easier using it with the Eclipse IDE. The integration with Eclipse is very good, the code completion support will help you work your way through an unfamiliar API, and the debugging support is excellent.  
 
 * (Optional) An Android device. The Android SDK supports Virtual Devices you can run on your laptop, but it’s quicker and easier to run your code on a real device.
