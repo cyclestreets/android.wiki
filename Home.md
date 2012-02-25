@@ -1,1 +1,1 @@
-Welcome to the android wiki!
+[[Installation: development setup]]
