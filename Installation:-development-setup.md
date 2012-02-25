@@ -4,7 +4,7 @@ What you'll need:
 
 * A Laptop. Linux, Windows, or Mac, whatever your preference.
 
-* [Eclipse IDE](http://www.eclipse.org/downloads/). Strictly speaking, the SDK and a text editor are more or less all you need, but you will probably find this a little easier using it with the Eclipse IDE. The integration with Eclipse is very good, the code completion support will help you work your way through an unfamiliar API, and the debugging support is excellent.
+* [Eclipse IDE](http://www.eclipse.org/downloads/) (Integrated Development Environment) - get the Eclipse Classic download. Strictly speaking, the SDK and a text editor are more or less all you need, but you will probably find this a little easier using it with the Eclipse IDE. The integration with Eclipse is very good, the code completion support will help you work your way through an unfamiliar API, and the debugging support is excellent.
 
 * The [Android SDK](http://developer.android.com/sdk/). To build the code, you’ll need the Android SDK. When installing the Android SDK, use the point-and-click installer, as otherwise it will download 3GB of stuff containing every possible component package, which is not necessary (see next bullet-point below).
 
