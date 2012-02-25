@@ -22,4 +22,4 @@ Now get the CycleStreets Android source code:
 
 * The [CycleStreets for Android source code](https://github.com/cyclestreets/android/). The source code lives up on GitHub, so grab a copy by forking it, then clone that to your local computer. If you don’t already have a Github account, you will need to create one. You’ll also need need a copy of Git itself.
 
-* The [eGit plugin for Eclipse](http://www.eclipse.org/egit/) is useful so that you can directly read from the downloaded Git repository on your computer. Once you have it, use File > Import > Git > Projects from Git > Next > URI > git@github.com:YOURUSERNAME/android.git
+* The [eGit plugin for Eclipse](http://www.eclipse.org/egit/) is useful so that you can directly read from the downloaded Git repository on your computer. To install the eGit plugin, in Eclipse go to Help > Install new software.. > http://download.eclipse.org/egit/updates > Add, and select the 'Eclipse Git Team Provider' items. Once you have it, use File > Import > Git > Projects from Git > Next > URI > git@github.com:YOURUSERNAME/android.git
