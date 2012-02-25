@@ -13,7 +13,7 @@ What you'll need:
   * SDK Tools
   * SDK Platform Tools
 
-* The Android Development Tools (ADT) Plugin for Eclipse
+* The [Android Development Tools (ADT) Plugin for Eclipse](http://developer.android.com/sdk/eclipse-adt.html#installing)
 
 * (Optional) An Android device. The Android SDK supports Virtual Devices you can run on your laptop, but it’s quicker and easier to run your code on a real device.
 
