@@ -2,7 +2,7 @@ What you'll need:
 
 * A Laptop. Linux, Windows, or Mac, whatever your preference.
 
-* The CycleStreets for Android source code. The source code lives up on GitHub, so grab a copy by forking it. If you don’t already have a Github account, you will need to create one. You’ll also need need a copy of Git itself.
+* The [CycleStreets for Android source code](CycleStreets for Android source code). The source code lives up on GitHub, so grab a copy by forking it. If you don’t already have a Github account, you will need to create one. You’ll also need need a copy of Git itself.
 
 * The [Android SDK](http://developer.android.com/sdk/). To build the code, you’ll need the Android SDK. Use the point-and-click installer, as otherwise it will download 3GB of stuff containing every possible component package, which is not necessary (see next bullet-point below).
 
