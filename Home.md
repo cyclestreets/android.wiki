@@ -1,1 +1,2 @@
-[[Installation: development setup]]
+* [[Installation: development setup]]
+* [[User Documentation]]
