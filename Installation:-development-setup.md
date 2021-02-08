@@ -14,6 +14,8 @@ What you'll need:
   * SDK Platform-tools
   * ![Android SDK components (shown ticked)](http://www.cyclestreets.net/blog/wp-content/uploads/Android_SDK_Components-e1330177241992.png)
 
+*JDK 1.8
+
 * The [Android Development Tools (ADT) Plugin for Eclipse](http://developer.android.com/sdk/eclipse-adt.html#installing)
 
 * (Optional) An Android device. The Android SDK supports Virtual Devices you can run on your laptop, but it’s quicker and easier to run your code on a real device.
