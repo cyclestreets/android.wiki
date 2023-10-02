@@ -12,7 +12,7 @@ What you'll need:
   * API level 8 (i.e. Android version 2.2) - you don't need the default (v15)
   * SDK Tools
   * SDK Platform-tools
-  * ![Android SDK components (shown ticked)](http://www.cyclestreets.net/blog/wp-content/uploads/Android_SDK_Components-e1330177241992.png)
+  * ![Android SDK components (shown ticked)](https://www.cyclestreets.org/wp-content/uploads/Android_SDK_Components-e1330177241992.png)
 
 * JDK 17
 
